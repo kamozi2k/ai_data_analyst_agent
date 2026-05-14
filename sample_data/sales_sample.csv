@@ -1,0 +1,31 @@
+date,region,category,product,units_sold,revenue,discount_percent,marketing_channel,customer_rating,returned
+2026-01-03,North,Electronics,Headphones,42,3780,10,Search,4.6,false
+2026-01-04,South,Home,Coffee Maker,18,2160,5,Social,4.2,false
+2026-01-05,East,Electronics,Smart Watch,25,6250,0,Email,4.7,false
+2026-01-06,West,Sports,Yoga Mat,60,1800,15,Social,4.1,false
+2026-01-07,North,Home,Air Purifier,12,3600,8,Search,4.4,false
+2026-01-08,South,Electronics,Headphones,35,3150,10,Email,4.5,false
+2026-01-09,East,Sports,Dumbbells,28,2800,0,Search,4.0,true
+2026-01-10,West,Home,Coffee Maker,22,2640,5,Direct,4.3,false
+2026-01-11,North,Electronics,Smart Watch,31,7750,0,Search,4.8,false
+2026-01-12,South,Sports,Yoga Mat,54,1620,20,Social,3.9,false
+2026-01-13,East,Home,Air Purifier,15,4500,5,Email,4.5,false
+2026-01-14,West,Electronics,Headphones,48,4320,12,Search,4.6,false
+2026-01-15,North,Sports,Dumbbells,19,1900,0,Direct,4.0,true
+2026-01-16,South,Home,Coffee Maker,16,1920,5,Search,4.1,false
+2026-01-17,East,Electronics,Smart Watch,27,6750,0,Social,4.7,false
+2026-01-18,West,Sports,Yoga Mat,70,2100,25,Social,3.8,false
+2026-01-19,North,Home,Air Purifier,10,3000,0,Email,4.4,false
+2026-01-20,South,Electronics,Headphones,30,2700,10,Search,4.5,false
+2026-01-21,East,Sports,Dumbbells,32,3200,5,Direct,4.2,false
+2026-01-22,West,Home,Coffee Maker,14,1680,0,Email,4.0,true
+2026-01-23,North,Electronics,Smart Watch,36,9000,5,Search,4.9,false
+2026-01-24,South,Sports,Yoga Mat,58,1740,15,Social,4.0,false
+2026-01-25,East,Home,Air Purifier,13,3900,10,Search,4.6,false
+2026-01-26,West,Electronics,Headphones,52,4680,10,Direct,4.7,false
+2026-01-27,North,Sports,Dumbbells,21,2100,0,Email,4.1,false
+2026-01-28,South,Home,Coffee Maker,20,2400,5,Social,4.2,false
+2026-01-29,East,Electronics,Smart Watch,24,6000,0,Search,4.6,false
+2026-01-30,West,Sports,Yoga Mat,62,1860,20,Social,3.9,false
+2026-01-31,North,Home,Air Purifier,11,3300,5,Direct,4.3,false
+2026-02-01,South,Electronics,Headphones,33,2970,10,Email,4.4,false
